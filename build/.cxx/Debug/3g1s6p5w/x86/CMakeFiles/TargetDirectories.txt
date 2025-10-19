@@ -1,0 +1,2 @@
+C:/Users/User/Documents/GitHub/election_manager/build/.cxx/Debug/3g1s6p5w/x86/CMakeFiles/edit_cache.dir
+C:/Users/User/Documents/GitHub/election_manager/build/.cxx/Debug/3g1s6p5w/x86/CMakeFiles/rebuild_cache.dir
